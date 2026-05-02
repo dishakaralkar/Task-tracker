@@ -1,2 +1,2 @@
 # Task-tracker
-A full-stack expense tracking web application built with Node.js, Express, and MySQL, featuring CRUD operations, SQL-based analytics, and interactive charts for category-wise spending insights.
+Full-stack Task Tracker with REST APIs and MySQL for managing tasks with real-time updates via a dynamic frontend.
